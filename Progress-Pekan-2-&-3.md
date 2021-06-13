@@ -4,3 +4,4 @@ Langkah-langkahnya yaitu :
 - membuat model API 
 - membuat halaman login 
 - membuat tampilan halaman depan aplikasi yang berisi drama korea terbaru (on going)
+- membuat halaman mendownload drama 
