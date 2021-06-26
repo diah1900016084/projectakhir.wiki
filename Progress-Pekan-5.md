@@ -1,1 +1,1 @@
-mengedit serta meninjau ulang aplikasi
+mengedit serta meninjau ulang aplikasi yang telah dibuat
